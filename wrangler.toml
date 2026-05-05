@@ -1,0 +1,7 @@
+name = "sec-filing-lookup"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT_KV"
+id = "957d0b9e26d940b78750b5caadb52a8f"
